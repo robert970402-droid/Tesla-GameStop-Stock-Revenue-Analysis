@@ -4,4 +4,4 @@ This IBM Python project compares historical share prices and quarterly revenue f
 
 [Open the project notebook](Revenue_Data_and_Building_a_Dashboard_With_Export.ipynb)
 
-The original notebook contains the code for questions 1–6 and two Markdown tables of reference revenue figures. Its code cells have no saved outputs. To view the stock dataframes and dashboards, run the notebook in Jupyter with network access to Yahoo Finance and the course data sources.
+Questions 1–4 show the first five historical stock records and the last five quarterly revenue records for each company. Questions 5 and 6 show the saved Matplotlib dashboards. All four dataframes and both dashboards can be viewed directly in the notebook preview.
